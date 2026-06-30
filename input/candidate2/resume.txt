@@ -1,0 +1,5 @@
+Skills: Python, Java, JavaScript, React.js, Node.js, Express.js, MongoDB, Python, React.js
+
+Education: KPR Institute of Engineering and Technology, Bachelor of Engineering in Computer Science, 2027
+
+Experience: Prodigy Infotech, Web Developer Intern, Dec 2024, Feb 2025, Applied modern frontend technologies to build responsive web applications using React.js and REST APIs.

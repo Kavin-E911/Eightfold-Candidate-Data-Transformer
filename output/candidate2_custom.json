@@ -1,0 +1,33 @@
+{
+  "name" : "Prakash Raj M",
+  "email" : "prakashwonder985@gmail.com",
+  "confidence" : 0.7833333333333333,
+  "provenance" : [ {
+    "field" : "candidateId",
+    "source" : "CSV"
+  }, {
+    "field" : "fullName",
+    "source" : "CSV"
+  }, {
+    "field" : "email",
+    "source" : "CSV"
+  }, {
+    "field" : "phone",
+    "source" : "CSV"
+  }, {
+    "field" : "location",
+    "source" : "CSV"
+  }, {
+    "field" : "currentCompany",
+    "source" : "CSV"
+  }, {
+    "field" : "skills",
+    "source" : "TXT"
+  }, {
+    "field" : "education",
+    "source" : "TXT"
+  }, {
+    "field" : "experience",
+    "source" : "TXT"
+  } ]
+}

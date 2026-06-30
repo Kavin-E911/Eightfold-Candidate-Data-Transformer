@@ -1,0 +1,71 @@
+{
+  "name" : "Kavin E",
+  "email" : "ekavin65@gmail.com",
+  "phone" : "+919750010881",
+  "skills" : [ {
+    "name" : "Java"
+  }, {
+    "name" : "Python"
+  }, {
+    "name" : "C"
+  }, {
+    "name" : "Html5"
+  }, {
+    "name" : "Css3"
+  }, {
+    "name" : "Javascript"
+  }, {
+    "name" : "React.js"
+  }, {
+    "name" : "Node.js"
+  }, {
+    "name" : "Express.js"
+  }, {
+    "name" : "Flask"
+  }, {
+    "name" : "Sql"
+  }, {
+    "name" : "Mongodb"
+  } ],
+  "education" : {
+    "institution" : "KPR Institute of Engineering and Technology",
+    "degree" : "Bachelor of Engineering in Computer Science and Engineering",
+    "graduationYear" : 2027
+  },
+  "experience" : {
+    "company" : "Prodigy Infotech",
+    "title" : "Web Developer Intern",
+    "startDate" : "Jan 2025",
+    "endDate" : "Feb 2025",
+    "description" : "Developed responsive web applications using HTML CSS JavaScript and integrated REST APIs."
+  },
+  "confidence" : 0.7833333333333333,
+  "provenance" : [ {
+    "field" : "candidateId",
+    "source" : "CSV"
+  }, {
+    "field" : "fullName",
+    "source" : "CSV"
+  }, {
+    "field" : "email",
+    "source" : "CSV"
+  }, {
+    "field" : "phone",
+    "source" : "CSV"
+  }, {
+    "field" : "location",
+    "source" : "CSV"
+  }, {
+    "field" : "currentCompany",
+    "source" : "CSV"
+  }, {
+    "field" : "skills",
+    "source" : "TXT"
+  }, {
+    "field" : "education",
+    "source" : "TXT"
+  }, {
+    "field" : "experience",
+    "source" : "TXT"
+  } ]
+}

@@ -1,0 +1,66 @@
+{
+  "candidateId" : "C003",
+  "name" : "Ananya Krishnan",
+  "email" : "ananya.k@gmail.com",
+  "phone" : "+919876501234",
+  "location" : "Chennai",
+  "currentCompany" : "Infosys",
+  "jobTitle" : "System Engineer",
+  "skills" : [ {
+    "name" : "Java"
+  }, {
+    "name" : "Spring boot"
+  }, {
+    "name" : "React.js"
+  }, {
+    "name" : "Sql"
+  }, {
+    "name" : "Git"
+  }, {
+    "name" : "Docker"
+  } ],
+  "education" : {
+    "institution" : "PSG College of Technology",
+    "degree" : "Bachelor of Engineering in Computer Science",
+    "graduationYear" : 2024
+  },
+  "experience" : {
+    "company" : "Cognizant",
+    "title" : "Full Stack Developer",
+    "startDate" : "Aug 2024",
+    "endDate" : "Present",
+    "description" : "Developed enterprise web applications using Java Spring Boot and React. Built REST APIs and integrated SQL databases."
+  },
+  "confidence" : 0.7849999999999999,
+  "provenance" : [ {
+    "field" : "candidateId",
+    "source" : "CSV"
+  }, {
+    "field" : "fullName",
+    "source" : "CSV"
+  }, {
+    "field" : "email",
+    "source" : "CSV"
+  }, {
+    "field" : "phone",
+    "source" : "CSV"
+  }, {
+    "field" : "location",
+    "source" : "CSV"
+  }, {
+    "field" : "currentCompany",
+    "source" : "CSV"
+  }, {
+    "field" : "jobTitle",
+    "source" : "CSV"
+  }, {
+    "field" : "skills",
+    "source" : "TXT"
+  }, {
+    "field" : "education",
+    "source" : "TXT"
+  }, {
+    "field" : "experience",
+    "source" : "TXT"
+  } ]
+}

@@ -1,0 +1,5 @@
+Skills: Java, JAVA, Spring Boot, React.js, React.js, SQL, Git, Docker
+
+Education: PSG College of Technology, Bachelor of Engineering in Computer Science, 2024
+
+Experience: Cognizant, Full Stack Developer, Aug 2024, Present, Developed enterprise web applications using Java Spring Boot and React. Built REST APIs and integrated SQL databases.

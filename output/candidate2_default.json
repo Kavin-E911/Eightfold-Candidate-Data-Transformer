@@ -1,0 +1,65 @@
+{
+  "candidateId" : "C002",
+  "name" : "Prakash Raj M",
+  "email" : "prakashwonder985@gmail.com",
+  "phone" : "+916282403880",
+  "location" : "Coimbatore",
+  "currentCompany" : "Prodigy Infotech",
+  "jobTitle" : null,
+  "skills" : [ {
+    "name" : "Python"
+  }, {
+    "name" : "Java"
+  }, {
+    "name" : "Javascript"
+  }, {
+    "name" : "React.js"
+  }, {
+    "name" : "Node.js"
+  }, {
+    "name" : "Express.js"
+  }, {
+    "name" : "Mongodb"
+  } ],
+  "education" : {
+    "institution" : "KPR Institute of Engineering and Technology",
+    "degree" : "Bachelor of Engineering in Computer Science",
+    "graduationYear" : 2027
+  },
+  "experience" : {
+    "company" : "Prodigy Infotech",
+    "title" : "Web Developer Intern",
+    "startDate" : "Dec 2024",
+    "endDate" : "Feb 2025",
+    "description" : "Applied modern frontend technologies to build responsive web applications using React.js and REST APIs."
+  },
+  "confidence" : 0.7833333333333333,
+  "provenance" : [ {
+    "field" : "candidateId",
+    "source" : "CSV"
+  }, {
+    "field" : "fullName",
+    "source" : "CSV"
+  }, {
+    "field" : "email",
+    "source" : "CSV"
+  }, {
+    "field" : "phone",
+    "source" : "CSV"
+  }, {
+    "field" : "location",
+    "source" : "CSV"
+  }, {
+    "field" : "currentCompany",
+    "source" : "CSV"
+  }, {
+    "field" : "skills",
+    "source" : "TXT"
+  }, {
+    "field" : "education",
+    "source" : "TXT"
+  }, {
+    "field" : "experience",
+    "source" : "TXT"
+  } ]
+}
